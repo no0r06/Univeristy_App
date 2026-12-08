@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="API/API.csproj" />
+  <Project Path="UMS.BLL/UMS.BLL.csproj" Id="4ddafeeb-eafc-4c07-981a-de13e0a7d203" />
+  <Project Path="UMS.DAL/UMS.DAL.csproj" Id="66295789-4d6c-4ece-8b44-e66b8938a706" />
+</Solution>
